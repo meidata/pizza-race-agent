@@ -1,0 +1,29 @@
+{
+  "name": "pizza-race-agent",
+  "version": "1.0.0",
+  "private": false,
+  "description": "A stage-friendly AI agent that races to order one valid pepperoni-and-jalapeno pizza.",
+  "type": "module",
+  "scripts": {
+    "agent": "tsx src/cli.ts",
+    "login": "tsx src/login.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "openai": "^6.39.0",
+    "playwright": "^1.55.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  }
+}
